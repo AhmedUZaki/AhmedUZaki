@@ -28,7 +28,9 @@ I am an AI researcher with an engineering background. I design optimization algo
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AhmedUZaki&amp;hide_border=true&amp;border_radius=0&amp;disable_animations=true&amp;background=0A1128&amp;stroke=34466E&amp;ring=42ACF0&amp;fire=42ACF0&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=42ACF0&amp;sideLabels=B5D3EA&amp;dates=B5D3EA">
-  <img src="https://streak-stats.demolab.com/?user=AhmedUZaki&amp;hide_border=true&amp;border_radius=0&amp;disable_animations=true&amp;background=F5F7FA&amp;stroke=B5D3EA&amp;ring=0C72B4&amp;fire=0C72B4&amp;currStreakNum=0A1128&amp;sideNums=0A1128&amp;currStreakLabel=0C72B4&amp;sideLabels=34466E&amp;dates=34466E" alt="Ahmed Zaki's GitHub contribution streak">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AhmedUZaki&amp;hide_border=true&amp;border_radius=0&amp;disable_animations=true&amp;background=0A1128&amp;stroke=34466E&amp;ring=42ACF0&amp;fire=42ACF0&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=42ACF0&amp;sideLabels=B5D3EA&amp;dates=B5D3EA">
+    <img src="https://streak-stats.demolab.com/?user=AhmedUZaki&amp;hide_border=true&amp;border_radius=0&amp;disable_animations=true&amp;background=F5F7FA&amp;stroke=B5D3EA&amp;ring=0C72B4&amp;fire=0C72B4&amp;currStreakNum=0A1128&amp;sideNums=0A1128&amp;currStreakLabel=0C72B4&amp;sideLabels=34466E&amp;dates=34466E" alt="Ahmed Zaki's GitHub contribution streak">
+  </picture>
+</p>
