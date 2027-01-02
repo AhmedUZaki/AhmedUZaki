@@ -14,7 +14,7 @@ I am an AI researcher with an engineering background. I design optimization algo
 - [Somersaulting Spider Optimizer (SSO)](https://doi.org/10.54216/JAIM.100105). *Journal of Artificial Intelligence and Metaheuristics*, 2025.
 - [Enhancing Wireless Sensor Network Efficiency through Al-Biruni Earth Radius Optimization](https://doi.org/10.32604/cmc.2024.049582). *Computers, Materials & Continua*, 2024.
 
-[All publications](https://ahmedmohamedzaki.com/publications/) · [Algorithms and code](https://ahmedmohamedzaki.com/algorithms-codes/) · [Talks](https://ahmedmohamedzaki.com/sessions/)
+[All publications](https://ahmedmohamedzaki.com/publications/) · [Algorithms and code](https://ahmedmohamedzaki.com/algorithms-codes/) · [Talks](https://ahmedmohamedzaki.com/talks/)
 
 ## Tools I built
 
